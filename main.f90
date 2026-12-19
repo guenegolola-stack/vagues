@@ -20,7 +20,9 @@ program main
     eps = 1.e-2_pr
     cfl = 0.9_pr
 
-    allocate(W(2,N+2), x(N+2), X_an(N+2), Term_Flux(2,N+2), Surf_libre(N+2), Wexact(2,N+2), W_an(2,N+2), Source(2,N+2), Bath(N+2), Term_Bath(2,N+2))
+    allocate(W(2,N+2), x(N+2), X_an(N+2), Term_Flux(2,N+2), Surf_libre(N+2), Wexact(2,N+2), W_an(2,N+2))
+    allocate(Source(2,N+2), Bath(N+2), Term_Bath(2,N+2))
+    
     Fout = Tmax * 1.e-1
 
     Wexact = 0._PR
