@@ -17,7 +17,7 @@ module CL
             W(:,1) = W(:,2)
             W(:,size(W,2)) = W(:,size(W,2)-1)
 
-        else if (type_cl == 2) then                !! Cas CL spécifique au choix de la solution manufacturee
+        else if (type_cl == 2) then                !! Cas CL spécifique au choix de la solution manufacturée
 
             W(1,1) = 1._pr + eps*exp(x(1)+t)
             W(2,1) = eps*exp(x(1)+t)
